@@ -101,7 +101,7 @@
     background-color: #a8b8a7;
     border-radius: 4px;
 }
-.join-button {
+/* .join-button {
     display: inline-block;
     padding: 10px 20px;
     background-color: #f3af30;
@@ -109,11 +109,25 @@
     text-decoration: none;
     border-radius: 4px;
     font-weight: 600;
+} */
+ .join-button {
+    display: inline-block;
+    padding: 12px 14px;
+    background-color: #4a7c59;
+    color: white;
+    border: 2px solid #2d6a4f;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
 }
+
 .join-button:hover {
-    background-color: #e59400;
+    background-color: #24543f;
 }
-.events-button {
+/* .join-button:hover {
+    background-color: #e59400;
+} */
+/* .events-button {
     display: inline-block;
     padding: 10px 20px;
     background-color: #4a7c59;
@@ -121,10 +135,24 @@
     text-decoration: none;
     border-radius: 4px;
     font-weight: 600;
+} */
+ .events-button {
+    display: inline-block;
+    padding: 12px 14px;
+    background-color: transparent;
+    color: #2d6a4f;
+    border: 2px solid #2d6a4f;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
 }
+
 .events-button:hover {
-    background-color: #3a6b4a;
+    background-color:#9cbb9a;
 }
+/* .events-button:hover {
+    background-color: #3a6b4a;
+} */
 .latest-news {
     margin: 40px 20px;
     text-align: center;
@@ -143,16 +171,20 @@ body {
     border-radius: 10px;
     justify-content: center;
     max-width: 1200px;
+    margin:auto;
 }
 .news-item {
-    max-width: 300px;
+    padding: 10px;
+    max-width: 400px;
     border-radius: 10px;
     border: 2px solid #d2ddd6;
 }
 .news-item img {
     width: 100%;
     height: auto;
-    border-radius: 10px;
+   aspect-ratio: 10/7;
+   object-fit: cover;
+   border-radius: 3px;
 }   
 .button-row {
     display: flex;
@@ -164,4 +196,8 @@ body {
     color: white;
     padding: 20px;
 
+}
+.membership-donate {
+    display: flex;
+    gap: 10px;
 }
