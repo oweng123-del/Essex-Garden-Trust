@@ -1,0 +1,167 @@
+.site-header {
+  background-color: #ffffff;
+  padding: 0px;
+  text-align: left;
+  padding-bottom: 10px;
+}
+.logo {
+  height: 40px;
+}  
+.search-bar {
+    text-align: right;
+    margin: 15px 0;
+}
+
+.search-bar input {
+    padding: 8px 12px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search-bar button {
+    padding: 8px 14px;
+    background: #4a7c59;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.membership button,
+.donate button {
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: none;
+  display: inline
+}
+
+
+.membership button {
+  background-color:#4a7c59;
+  color: white;
+   border: 2px solid #2d6a4f;
+}
+
+.membership button:hover {
+  background-color: #24543f;
+}
+
+
+.donate button {
+  background-color: transparent;
+  color: #2d6a4f;
+  border: 2px solid #2d6a4f;
+}
+
+.donate button:hover {
+  background-color: #e9f5ef;
+}
+.search-bar button:hover {
+    background: #3a6b4a;
+}
+
+.top-area {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 10px 20px;
+}
+.nav-bar{
+  padding-bottom: 50px;  
+  border-bottom: 1.5px solid black;
+}
+.nav-bar ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+.nav-bar a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+}
+.nav-bar a:hover {
+    background-color: #acacac;
+    color: #000;
+}
+.nav-bar li {
+    float: left;
+}
+.promotional-banner{
+    padding: 20px;
+    margin-top: 0px;
+    background-color: #a8b8a7;
+    border-radius: 4px;
+}
+.join-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f3af30;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+.join-button:hover {
+    background-color: #e59400;
+}
+.events-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4a7c59;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+.events-button:hover {
+    background-color: #3a6b4a;
+}
+.latest-news {
+    margin: 40px 20px;
+    text-align: center;
+}
+body {
+    font-family: 'Inter', sans-serif;
+}
+.latest-news {
+    margin: 40px 20px;
+    text-align: center;
+}
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border-radius: 10px;
+    justify-content: center;
+    max-width: 1200px;
+}
+.news-item {
+    max-width: 300px;
+    border-radius: 10px;
+    border: 2px solid #d2ddd6;
+}
+.news-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}   
+.button-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.site-footer {
+    background-color: #4a7c59;
+    color: white;
+    padding: 20px;
+
+}
