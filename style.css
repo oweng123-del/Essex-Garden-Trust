@@ -238,3 +238,29 @@ body {
     font-size: 35px;
     padding: 10px;
 }
+.contact-us-section {
+    margin: 40px auto;
+    text-align: left;
+    margin-top: 40px;
+    border-color: #4a7c59;
+    border: 2px solid;
+    border-radius: 3px;
+    padding: 20px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.contact-us-section label {
+    display: block;
+    margin-bottom: 5px;
+}
+.contact-us-section form div {
+    margin-bottom: 15px;
+}
+.contact-us-section input,
+.contact-us-section textarea {
+    width: 70%;
+    padding: 10px;
+    border: 2px solid #cacaca;
+    border-radius: 4px;
+}
