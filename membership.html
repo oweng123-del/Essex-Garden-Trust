@@ -6,50 +6,117 @@
     <title>Essex Garden Trust</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
     <header class="site-header">
-        <div class="top-area">
-            <div class="logo">
-                <img src="images/Screenshot 2026-02-20 112203.png" class="logo">
-            </div>
-
-            <div class="search-bar">
-                <input type="text" placeholder="Search...">
-                <button>Search</button>
-            </div>
-
-            <div class="membership-donate">
-                <div class="membership">
-                    <a href="membership.html">
-                        <button>Become a member</button>
-                    </a>
-                </div>
-                <div class="donate">
-                    <a href="donate.html">
-                        <button>Donate</button>
-                    </a>
-                </div>
-            </div>
+    <div class="top-area">
+   <div class="logo">
+         <img src="images/Screenshot 2026-02-20 112203.png"  class="logo">
         </div>
-
-        <div class="nav-bar">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="membership.html">Membership</a></li>
-                <li><a href="archives.html">Archives</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+     <div class="search-bar">
+        <input type="text" placeholder="Search...">
+        <button>Search</button>
+      </div>
+    <div class="text-size-controls">
+    <button onclick="increaseText()">A+</button>
+    <button onclick="decreaseText()">A−</button>
+</div>
+      <div class="membership-donate">
+            <div class="membership">
+                <a href="membership.html">
+        <button>Become a member</button>
+                </a>
         </div>
-    </header>
+        <div class="donate">
+            <a href="donate.html">
+        <button>Donate</button>
+            </a>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class ="nav-bar">
+    <ul> <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </div>
+</header>   
 
-    <main>
-        <!-- PAGE CONTENT GOES HERE -->
-    </main>
+   <main>
+    <div class="membership-section">
 
-   <footer class="site-footer">
+        <img src="images/pexels-leigh-patrick-14477-298246.jpg" 
+             alt="Garden flowers" 
+             class="flowerimage">
+
+        <h2>Become a Member of Essex Garden Trust</h2>
+        <p>
+            Gardens and landscapes shape the character of our county. They hold stories, memories, craftsmanship,
+            and centuries of care — and at Essex Garden Trust, we work to make sure those stories are understood,
+            celebrated, and protected. Becoming a member means joining a community of people who share that same
+            love of green spaces, their history, and their future.
+        </p>
+
+        <h3>Why Your Membership Matters</h3>
+        <p>
+            Memberships help us continue researching and documenting Essex’s historic gardens and landscapes,
+            produce inventories used in planning decisions and academic study, offer informed comment on
+            development proposals, share knowledge through publications and events, and strengthen the voice
+            for conservation across the county.
+        </p>
+
+        <p>
+            And just as importantly, you become part of a friendly, welcoming community of people who care about
+            the same things you do.
+        </p>
+
+        <h3>What You’ll Enjoy as a Member</h3>
+        <ul>
+            <li>A twice‑yearly Journal filled with articles, research, and news</li>
+            <li>A monthly email Newsletter with upcoming events and updates</li>
+            <li>Access to garden visits, talks, courses, and social gatherings</li>
+            <li>Opportunities to meet like‑minded people throughout the year</li>
+            <li>Chances to volunteer, learn new skills, or contribute to research</li>
+        </ul>
+
+        <p>
+            Many of our events take place at Writtle University College, where we have strong and long‑standing ties,
+            and where members can enjoy expert‑led talks and courses in a welcoming setting.
+        </p>
+
+        <h3>Additional Member Benefits</h3>
+        <p>
+            We are delighted that The Gardens Trust, the UK’s national charity for garden heritage, offers reduced
+            membership rates to our county members. Details are available in a separate download, or you can visit
+            their website directly.
+        </p>
+
+        <h3>Join Us</h3>
+        <p>
+            We always welcome new members. By joining Essex Garden Trust, you support our aims, help protect Essex’s
+            green heritage, and become part of a community that values gardens, landscapes, and the stories they hold.
+        </p>
+
+        <p>
+            <a href="PDFs/Membership+form+9+March+21+pdf.docx">Download the membership form</a>, complete it, and send it
+            to the address provided. We look forward to welcoming you.
+        </p>
+
+        <p>
+            If you’re not ready to become a member just yet, you can still stay connected by signing up for our
+            monthly Newsletter, which will keep you informed about events, news, and opportunities.
+        </p>
+
+    </div>
+</main>
+
+  <footer class="site-footer">
         <div class="trademark">
             <h3>Essex Garden Trust:</h3>
             <p>2026 Essex Garden Trust. All rights reserved.</p>
@@ -58,14 +125,25 @@
         <div class="social-media">
               <h3>Follow us on:</h3>
             <div class="social-media-icons">
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-twitter"></i>
+                
+    <a href="https://www.facebook.com/essexgardenstrust" traget='_blank'>
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://www.instagram.com/essexgardenstrust_/" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://twitter.com/essexgardenstrust" target="_blank">
+        <i class="fa-brands fa-twitter"></i>
+    </a>
+</div>
             </div>
             <div class="contact-info">
                 <h3>Contact us:</h3>
                 <p>Email: info@essexgardentrust.org</p>
             </div>
     </footer>
+       <script src="script.js"></script>
 </body>
 </html>

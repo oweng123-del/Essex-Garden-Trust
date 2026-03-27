@@ -1,0 +1,11 @@
+{
+  "workers": [
+    { "name": "Alice Green", "role": "Research Volunteer" },
+    { "name": "Ben Carter", "role": "Archivist" },
+    { "name": "Chloe Turner", "role": "Events Assistant" },
+    { "name": "Daniel Brooks", "role": "Team Coordinator" },
+    { "name": "Ella Morris", "role": "Communications" },
+    { "name": "Finn Harper", "role": "Gardens Surveyor" },
+    { "name": "Grace Nolan", "role": "Admin Support" }
+  ]
+}

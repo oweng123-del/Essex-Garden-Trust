@@ -6,44 +6,47 @@
     <title>Essex Garden Trust</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
     <header class="site-header">
-        <div class="top-area">
-            <div class="logo">
-                <img src="images/Screenshot 2026-02-20 112203.png" class="logo">
-            </div>
-
-            <div class="search-bar">
-                <input type="text" placeholder="Search...">
-                <button>Search</button>
-            </div>
-
-            <div class="membership-donate">
-                <div class="membership">
-                    <a href="membership.html">
-                        <button>Become a member</button>
-                    </a>
-                </div>
-                <div class="donate">
-                    <a href="donate.html">
-                        <button>Donate</button>
-                    </a>
-                </div>
-            </div>
+    <div class="top-area">
+   <div class="logo">
+         <img src="images/Screenshot 2026-02-20 112203.png"  class="logo">
         </div>
-
-        <div class="nav-bar">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="membership.html">Membership</a></li>
-                <li><a href="archives.html">Archives</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+     <div class="search-bar">
+        <input type="text" placeholder="Search...">
+        <button>Search</button>
+      </div>
+    <div class="text-size-controls">
+    <button onclick="increaseText()">A+</button>
+    <button onclick="decreaseText()">A−</button>
+</div>
+      <div class="membership-donate">
+            <div class="membership">
+                <a href="membership.html">
+        <button>Become a member</button>
+                </a>
         </div>
-    </header>
+        <div class="donate">
+            <a href="donate.html">
+        <button>Donate</button>
+            </a>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class ="nav-bar">
+    <ul> <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </div>
+</header>   
 
     <main>
         <div class="about-us-page">
@@ -53,13 +56,7 @@
         <h2>How we work</h2>
         <p>We protect Essex's precious green spaces - past and present - by identifying and recording their details, and making that information available; and we influence Essex's future green spaces for the well-being of everyone, by using our knowledge to provide informed comment on relevant plans for development.  </p>
         <h2>Our Team</h2>
-        <ul>
-            <li>John Doe - Chair</li>
-            <li>Jane Smith - Treasurer</li>
-            <li>Bob Johnson - Secretary</li>
-            <li>Alice Brown - Researcher</li>
-            <li>Tom Wilson - Outreach Coordinator</li>
-        </ul>
+        <ul id="teamList"></ul>
         <h2>Get Involved</h2>
         <p>EGT is a registered charity run entirely by volunteers who care about gardens and landscapes at every scale; from heritage landscapes, to private gardens and public roadside verges.  We understand that they all matter and have a value; not only to the quality of our environment, but also to the quality of our lives.</p>
         <p>If you would like to become a member or want to help us with research or admin, then do <a href="images/Membership+form+9+March+21+pdf.docx">join us</a>. (A membership application page will open in a separate download. Please print, fill out and post to the address on the page. We look forward to welcoming you.)</p>
@@ -79,16 +76,28 @@
             <p>Registered Charity Number 1057876</p>
         </div>
         <div class="social-media">
-              <h3>Follow us on:</h3>
+            <h3>Follow us on:</h3>
             <div class="social-media-icons">
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-twitter"></i>
+                 <a href="https://www.facebook.com/essexgardenstrust" traget='_blank'>
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://www.instagram.com/essexgardenstrust_/" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://twitter.com/essexgardenstrust" target="_blank">
+        <i class="fa-brands fa-twitter"></i>
+    </a>
             </div>
+        </div>
             <div class="contact-info">
                 <h3>Contact us:</h3>
                 <p>Email: info@essexgardentrust.org</p>
             </div>
     </footer>
+    <script>
+</script>
+   <script src="script.js"></script>
 </body>
 </html>

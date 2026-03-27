@@ -7,45 +7,57 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
 </head>
 <body>
     <header class="site-header">
-    <div class="top-area">
-   <div class="logo">
-         <img src="images/Screenshot 2026-02-20 112203.png"  class="logo">
+        <div class="top-area">
+            <div class="logo">
+                <img src="images/Screenshot 2026-02-20 112203.png" class="logo">
+            </div>
+            <div class="search-bar">
+  <form onsubmit="searchSite(event)">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button type="submit">Search</button>
+</form>
+</div>
+            <div class="membership-donate">
+                  <div class="button-row-top"></div>
+                <div class="membership">
+                    <a href="membership.html">
+                        <button>Become a member</button>
+                    </a>
+                </div>
+                <div class="donate">
+                    <a href="donate.html">
+                        <button>Donate</button>
+                    </a>
+                </div>
+                <div class="text-size-controls">
+                <button onclick="increaseText()">A+</button>
+                <button onclick="decreaseText()">A−</button>
+            </div>
+            </div>
         </div>
-     <div class="search-bar">
-        <input type="text" placeholder="Search...">
-        <button>Search</button>
-      </div>
-      <div class="membership-donate">
-            <div class="membership">
-                <a href="membership.html">
-        <button>Become a member</button>
-                </a>
         </div>
-        <div class="donate">
-            <a href="donate.html">
-        <button>Donate</button>
-            </a>
+        <div class="nav-bar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="archives.html">Archives</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
-        </div>
-      </div>
-    </div>
-    <div class ="nav-bar">
-    <ul> <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="membership.html">Membership</a></li>
-        <li><a href="archives.html">Archives</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-    </div>
-</header>   
+    </header>
 <main>
         <div class="promotional-banner">
-        <h1>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <h1>Become a member</h1>
+        <p>We’d love you to be part of our community. By joining us, you’ll help protect Essex’s green spaces, share their stories, and support the landscapes that make our county unique. Whether you enjoy local history, nature, or simply want to give something back, your involvement makes a real difference.</p>
+
+<p>Together, we can make sure these places continue to thrive — not just as beautiful landscapes, but as spaces that support wildlife, connect communities, and offer peaceful moments for everyone. Your support helps shape a greener, healthier future for Essex, and we’re excited to welcome you along.</p>
          <div class="button-row">
         <a href="membership.html" class="join-button">Become a Member for just £25/year</a>
         <a href="events.html" class="events-button">Explore our upcoming events</a>
@@ -53,7 +65,9 @@
         </div>
         <div class="What-we-do">
         <h2>What we do:</h2>
-        <p>We work to protect important green spaces in Essex, both from the past and today. We do this by finding and recording information about them and making that information available to others. Using what we know, we also give informed opinions on development plans so that future green spaces in Essex can benefit everyone’s wellbeing.</p>
+        <p>We’re here to look after the green spaces that make Essex such a great place to live. We research them, record what makes them special, and share that knowledge so more people can enjoy and appreciate these places.</p>
+
+<p>We also use what we learn to give thoughtful, well‑informed advice on development plans. Our goal is to help shape future green spaces so they support wildlife, reflect local character, and offer welcoming places for everyone’s wellbeing.</p>
         </div>
         <div class="latest-news">
             <h2>Latest News</h2>
@@ -90,8 +104,9 @@
                 </div>
             </section>
         </div>
+        
     </main>
-      <footer class="site-footer">
+     <footer class="site-footer">
         <div class="trademark">
             <h3>Essex Garden Trust:</h3>
             <p>2026 Essex Garden Trust. All rights reserved.</p>
@@ -100,14 +115,24 @@
         <div class="social-media">
               <h3>Follow us on:</h3>
             <div class="social-media-icons">
-                <i class="fa-brands fa-facebook"></i>
-                <i class="fa-brands fa-instagram"></i>
-                <i class="fa-brands fa-twitter"></i>
+                 <a href="https://www.facebook.com/essexgardenstrust" traget='_blank'>
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://www.instagram.com/essexgardenstrust_/" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://twitter.com/essexgardenstrust" target="_blank">
+        <i class="fa-brands fa-twitter"></i>
+    </a>
+            </div>
             </div>
             <div class="contact-info">
                 <h3>Contact us:</h3>
                 <p>Email: info@essexgardentrust.org</p>
             </div>
     </footer>
+       <script src="script.js"></script>
 </body>
 </html>

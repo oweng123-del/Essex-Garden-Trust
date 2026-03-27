@@ -6,44 +6,47 @@
     <title>Essex Garden Trust</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
     <header class="site-header">
-        <div class="top-area">
-            <div class="logo">
-                <img src="images/Screenshot 2026-02-20 112203.png" class="logo">
-            </div>
-
-            <div class="search-bar">
-                <input type="text" placeholder="Search...">
-                <button>Search</button>
-            </div>
-
-            <div class="membership-donate">
-                <div class="membership">
-                    <a href="membership.html">
-                        <button>Become a member</button>
-                    </a>
-                </div>
-                <div class="donate">
-                    <a href="donate.html">
-                        <button>Donate</button>
-                    </a>
-                </div>
-            </div>
+    <div class="top-area">
+   <div class="logo">
+         <img src="images/Screenshot 2026-02-20 112203.png"  class="logo">
         </div>
-
-        <div class="nav-bar">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="membership.html">Membership</a></li>
-                <li><a href="archives.html">Archives</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+     <div class="search-bar">
+        <input type="text" placeholder="Search...">
+        <button>Search</button>
+      </div>
+    <div class="text-size-controls">
+    <button onclick="increaseText()">A+</button>
+    <button onclick="decreaseText()">A−</button>
+</div>
+      <div class="membership-donate">
+            <div class="membership">
+                <a href="membership.html">
+        <button>Become a member</button>
+                </a>
         </div>
-    </header>
+        <div class="donate">
+            <a href="donate.html">
+        <button>Donate</button>
+            </a>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class ="nav-bar">
+    <ul> <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="archives.html">Archives</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </div>
+</header>   
 
     <main>
         <div class="upcoming-events">
@@ -51,6 +54,7 @@
             <section class="events-grid">
                 <div class="event-item">
                     <h3>Dr David Marsh on “The Great Geranium Robbery”</h3>
+                    <img src="images\pexels-karola-g2-5530.jpg" alt="events image" class="events-img">
                     <h4><strong>Saturday 7 February at 2pm at Ingatestone Community Hall</strong></h4>
 <p>The late 18th century saw a big expansion in Britain’s empire and as a result the importation of lots of “new” and “exotic” plants from all round the world. They were bought into commercial production, and our gardens and greenhouses by specialist nurserymen like Daniel Grimwood of Kensington. In 1795 rare plants were stolen from his nursery grounds including some newly introduced geraniums and ericas from South Africa. A suspect was quickly identified and arrested but strongly protested his innocence. The case ended up at the Old Bailey and pitted Grimwood against the plant collector who was accused of stealing it.  This is the story not just of the court case that focussed on the stolen geraniums but the fascinating story of the rapid increased in the range of plants in Britain’s gardens and the ways that plant nurseries operated.</p>
 <p>Tickets available:</p>
@@ -58,6 +62,7 @@
                 </div>
                 <div class="event-item">
                     <h3>Dr Alison Moller on “Pioneering English Plantswomen”</h3>
+                    <img src="images\pexels-silverkblack-36729260.jpg" alt="events image" class="events-img">
                     <h4><strong>Saturday 7 March 2026 at 2pm at Ingatestone Community Hall</strong></h4>
 <p>Garden Design was predominantly a male preserve right up to the end of 19th century. Even though they must have had some influence over the designers, women were not encouraged to venture into this large-scale arena in their own right. This talk shines a light on the achievements of three remarkable women who all earned the respect of the gardening world. In the 17th century, Mary, Duchess of Beaufort and Queen Mary II both concentrated on the small scale – the study and care of the plants which made up the grand designs. As skilled plantswomen able to propagate and record the previously unknown specimens arriving from the New World, their expertise was sought by their male peers. Maria Jacson not only studied botany, which by the 19thcentury had become rather risqué, she also ventured into garden design and paved the way for other women to follow. None of these women are as well-known as they deserve to be and by looking at their lives and achievements it is possible to obtain some idea of the barriers they overcame.</p>
 <p>Tickets available:</p>
@@ -117,7 +122,7 @@
 
     </main>
 
-    <footer class="site-footer">
+   <footer class="site-footer">
         <div class="trademark">
             <h3>Essex Garden Trust:</h3>
             <p>2026 Essex Garden Trust. All rights reserved.</p>
@@ -129,6 +134,7 @@
                 <i class="fa-brands fa-facebook"></i>
                 <i class="fa-brands fa-instagram"></i>
                 <i class="fa-brands fa-twitter"></i>
+            </div>
             </div>
             <div class="contact-info">
                 <h3>Contact us:</h3>

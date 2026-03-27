@@ -1,8 +1,11 @@
+*{box-sizing: border-box;}
 .site-header {
   background-color: #ffffff;
   padding: 0px;
   text-align: left;
   padding-bottom: 10px;
+
+  margin: auto;
 }
 .logo {
   height: 40px;
@@ -73,23 +76,28 @@
 .search-bar button:hover {
     background: #3a6b4a;
 }
-
 .top-area {
     display: flex;
     justify-content: space-between; 
     align-items: center;            
     padding: 10px 20px;
+    max-width: 1600px;
+    margin: auto;
 }
 .nav-bar{
-  padding-bottom: 50px;  
-  border-bottom: 1.5px solid black;
+  
 }
 .nav-bar ul{
     list-style: none;
     margin: 0;
     padding: 0;
-    background-color: #f8f8f8;
+    background-color: #ffffff;
     text-align: center;
+    display:flex;
+    flex-direction: row ;
+    justify-content: center;
+    border-bottom: 1.5px solid black;
+    padding: 5px;
 }
 .nav-bar a {
     display: block;
@@ -97,6 +105,7 @@
     text-decoration: none;
     color: #000000;
     font-weight: 500;
+       border: 2px solid #ffffff;
 }
 .nav-bar a:hover {
     background-color: #e9f5ef;
@@ -105,14 +114,14 @@
     border: 2px solid #2d6a4f;
     border-radius: 3px;
 }
-.nav-bar li {
-    float: left;
-}
+
 .promotional-banner{
     padding: 20px;
     margin-top: 0px;
     background-color: #a8b8a7;
     border-radius: 4px;
+    max-width: 1600px;
+    margin: auto;
 }
 /* .join-button {
     display: inline-block;
@@ -183,12 +192,12 @@ body {
     gap: 20px;
     border-radius: 10px;
     justify-content: center;
-    max-width: 1200px;
+    max-width: 1600px;
     margin:auto;
 }
 .news-item {
-    padding: 10px;
-    max-width: 400px;
+    padding: 20px;
+    max-width: 600px;
     border-radius: 10px;
     border: 2px solid #d2ddd6;
 }
@@ -213,9 +222,10 @@ body {
 .membership-donate {
     display: flex;
     gap: 10px;
+    flex-wrap: wrap;
 }
 .What-we-do {
-    max-width: 1200px;
+    max-width: 1400px;
     margin: 0 auto;
     padding: 20px 0; 
 }
@@ -225,21 +235,22 @@ body {
 }
 .social-media-icons {
     font-size: 40px;
-    color:#ffffff;
+   
 }
 
 .site-footer {
     display: flex;             
-    justify-content: space-between;
-    align-items: flex-start; 
+    justify-content: space-around;
     padding: 20px;
     background-color: #4a7c59;
     color: white;
+    text-align: center;
 }
 
 .social-media-icons i{
     font-size: 35px;
     padding: 10px;
+     color:#ffffff;
 }
 .contact-us-section {
     margin: 40px auto;
@@ -251,7 +262,7 @@ body {
     padding: 20px;
     width: 100%;
     max-width: 600px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: rgb(246, 246, 246);
 }
 .contact-us-section label {
     display: block;
@@ -269,7 +280,7 @@ body {
 }
 .about-us-page {
    
-    max-width: 1200px;
+    max-width: 1400px;
     margin: 0 auto;
     padding: 20px;
     display: flex;
@@ -278,6 +289,7 @@ body {
     float: right;
     width: 150%;
     margin-left: 20px;
+    max-width: 500px;
 }
 
 .about-us-image img {
@@ -292,6 +304,9 @@ a {
 
 a:hover {
     text-decoration: underline;
+}
+.social-media-icons a:hover{
+text-decoration: none;
 }
 .upcoming-events {
     margin: 40px;
@@ -313,7 +328,7 @@ a:hover {
     gap: 20px;
     border-radius: 10px;
     justify-content: center;
-    max-width: 1200px;
+    max-width: 1400px;
     margin:auto;
 }
 .event-item {
@@ -341,7 +356,7 @@ a:hover {
     gap: 20px;
     border-radius: 10px;
     justify-content: center;
-    max-width: 1200px;
+    max-width: 1400px;
     margin:auto;
 }
 .previous-event-item {
@@ -352,6 +367,107 @@ a:hover {
 .legal-bits {
     margin: 40px;
     text-align: left;
-    max-width: 1200px;
+    max-width: 1400px;
     margin:auto;
+}
+.read-more-container{
+    display:flex;
+    flex-direction:column;
+    max-width:1400px;
+    margin: auto;
+    
+
+}
+.container{
+    padding:2rem;
+    background-color: #f8f8f8;
+    border-radius:2px;
+justify-content: center;
+}
+.read-more-btn{
+    color: #24543f;
+}
+.read-more-text{
+display:none;
+}
+.read-more-text--show{
+    display:block;
+}
+.inventory-item h3 {
+    color: #2d6a4f;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.inventory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    border-radius: 10px;
+    justify-content: center;
+    max-width: 1400px;
+    margin:auto;
+}
+.inventory-item {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #d2ddd6;
+}
+.membership-section{
+    max-width: 1400px; 
+    margin: 0 auto;
+}
+.membership-section h3{
+    color: #2d6a4f;
+}
+.membership-section h2{         
+    color:#24543f;
+}
+.membership-section p{
+    padding-bottom: 20px;
+}
+.donate-btn {
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+   border: 2px solid #2d6a4f;
+   background-color:#4a7c59;
+}
+.donation-button{
+    padding-bottom: 20px;
+}
+.mainpart{
+    margin: 0 auto;
+}
+.text-size-controls button {
+    background-color: #4a7c59;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    height: 100%;
+ 
+}
+
+.text-size-controls button:hover {
+    background-color: #3a6347;
+}
+.flowerimage {
+  float: right;
+  width: 40%;
+  margin: 0 20px;
+  border-radius: 8px;
+}
+.events-img {
+     width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+
+}
+.archives-img {
+     width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
 }
