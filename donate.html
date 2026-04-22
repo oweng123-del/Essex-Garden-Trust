@@ -8,45 +8,50 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
 </head>
 <body>
     <header class="site-header">
-    <div class="top-area">
-   <div class="logo">
-         <img src="images/Screenshot 2026-02-20 112203.png"  class="logo">
-        </div>
-     <div class="search-bar">
-        <input type="text" placeholder="Search...">
-        <button>Search</button>
-      </div>
-    <div class="text-size-controls">
-    <button onclick="increaseText()">A+</button>
-    <button onclick="decreaseText()">A−</button>
+        <div class="top-area">
+            <div class="logo">
+                <img src="images/Screenshot 2026-02-20 112203.png" class="logo">
+            </div>
+            <div class="search-bar">
+  <form onsubmit="searchSite(event)">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button type="submit">Search</button>
+</form>
 </div>
-      <div class="membership-donate">
-            <div class="membership">
-                <a href="membership.html">
-        <button>Become a member</button>
-                </a>
+            <div class="membership-donate">
+                  <div class="button-row-top"></div>
+                <div class="membership">
+                    <a href="membership.html">
+                        <button>Become a member</button>
+                    </a>
+                </div>
+                <div class="donate">
+                    <a href="donate.html">
+                        <button>Donate</button>
+                    </a>
+                </div>
+                <div class="text-size-controls">
+                <button onclick="increaseText()">A+</button>
+                <button onclick="decreaseText()">A−</button>
+            </div>
+            </div>
         </div>
-        <div class="donate">
-            <a href="donate.html">
-        <button>Donate</button>
-            </a>
         </div>
+        <div class="nav-bar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="archives.html">Archives</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
-      </div>
-    </div>
-    <div class ="nav-bar">
-    <ul> <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="events.html">Events</a></li>
-        <li><a href="membership.html">Membership</a></li>
-        <li><a href="archives.html">Archives</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-    </div>
-</header>   
+    </header>
 
     <main>
         <div class="about-us-page">

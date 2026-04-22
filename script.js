@@ -1,21 +1,22 @@
 const parentContainer = document.querySelector('.read-more-container');
 
-parentContainer.addEventListener('click', event => {
+if (parentContainer) {
+    parentContainer.addEventListener('click', event => {
+        const current = event.target;
 
-    const current = event.target;
+        const isReadMoreBtn = current.className.includes('read-more-btn');
+        if (!isReadMoreBtn) return;
 
-    const isReadMoreBtn = current.className.includes('read-more-btn');
+        const currentText = event.target.parentNode.querySelector('.read-more-text');
 
-    if (!isReadMoreBtn) return;
+        currentText.classList.toggle('read-more-text--show');
 
-    const currentText = event.target.parentNode.querySelector('.read-more-text');
+        current.textContent = current.textContent.includes('Read More')
+            ? "Read Less..."
+            : "Read More...";
+    });
+}
 
-    currentText.classList.toggle('read-more-text--show');
-
-    current.textContent = current.textContent.includes('Read More')
-        ? "Read Less..."
-        : "Read More...";
-});
 function fetchJson() {
     fetch('team.json')
         .then((response) => response.json())
@@ -34,6 +35,8 @@ function processJson(json) {
 
     document.getElementById("teamList").innerHTML = html;
 }
+fetchJson();
+
 function searchSite(event) {
     event.preventDefault();
 
@@ -55,4 +58,15 @@ function searchSite(event) {
     }
 
     alert("No results found");
+}
+let fontSize = 16;
+
+function increaseText() {
+    fontSize = fontSize + 2;
+    document.body.style.fontSize = fontSize + "px";
+}
+
+function decreaseText() {
+    fontSize = fontSize - 2;
+    document.body.style.fontSize = fontSize + "px";
 }

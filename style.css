@@ -441,17 +441,16 @@ display:none;
     margin: 0 auto;
 }
 .text-size-controls button {
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 2px solid #2d6a4f;
     background-color: #4a7c59;
     color: white;
-    padding: 8px 14px;
-    border-radius: 6px;
-    height: 100%;
- 
 }
 
-.text-size-controls button:hover {
-    background-color: #3a6347;
-}
+
 .flowerimage {
   float: right;
   width: 40%;
@@ -470,4 +469,12 @@ display:none;
     height: 300px;
     object-fit: cover;
     border-radius: 8px;
+}
+html {
+    font-size: 100%;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
 }
